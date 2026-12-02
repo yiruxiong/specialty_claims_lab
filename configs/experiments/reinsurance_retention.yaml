@@ -1,0 +1,13 @@
+name: reinsurance_retention
+experiment: reinsurance_retention
+description: Per-risk XoL retention selection with cost of capital
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  lines:
+  - ENG
+  - MHL
+  - CON
+  n_sim_years: 20000
+  cost_of_capital: 0.1

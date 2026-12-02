@@ -1,0 +1,15 @@
+name: severity_tail
+experiment: severity_tail
+description: Severity family comparison, GPD tail and excess-layer pricing
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  threshold_quantile: 0.9
+  layers:
+  - - 1000000.0
+    - 4000000.0
+  - - 5000000.0
+    - 5000000.0
+  - - 10000000.0
+    - 15000000.0

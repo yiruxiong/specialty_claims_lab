@@ -1,0 +1,7 @@
+name: settlement_survival
+experiment: settlement_survival
+description: 'Settlement durations: naive vs Kaplan-Meier vs truth; Cox hazard ratios'
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params: {}

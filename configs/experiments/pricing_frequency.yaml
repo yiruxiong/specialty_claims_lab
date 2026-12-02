@@ -1,0 +1,9 @@
+name: pricing_frequency
+experiment: pricing_frequency
+description: Flat vs Poisson GLM vs GBM frequency on an out-of-time holdout
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  holdout_from_uw_year: 2022
+  large_cap: 5000000.0

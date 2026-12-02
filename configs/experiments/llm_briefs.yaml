@@ -1,0 +1,9 @@
+name: llm_briefs
+experiment: llm_briefs
+description: LLM claim briefs with guardrails (offline mock backend)
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  backend: mock
+  n_claims: 25

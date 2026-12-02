@@ -1,0 +1,8 @@
+name: reserving_aggregate
+experiment: reserving_aggregate
+description: Chain ladder, BF, Cape Cod and Mack vs true ultimates
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  prior_elr: 0.65

@@ -1,0 +1,8 @@
+name: da_oversight
+experiment: da_oversight
+description: Delegated authority coverholder monitoring (funnel limits)
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  alpha: 0.05

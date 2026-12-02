@@ -1,0 +1,7 @@
+name: portfolio_eda
+experiment: portfolio_eda
+description: Portfolio profile and heavy-tail diagnostics by line
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params: {}

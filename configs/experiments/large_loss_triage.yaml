@@ -1,0 +1,8 @@
+name: large_loss_triage
+experiment: large_loss_triage
+description: 'FNOL large-loss identification: rule vs logistic vs GBM (+text)'
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  threshold_100: 1000000.0

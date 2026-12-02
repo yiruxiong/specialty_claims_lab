@@ -1,0 +1,8 @@
+name: causal_counsel
+experiment: causal_counsel
+description: Effect of early specialist counsel on litigated claim cost
+synthetic:
+  seed: 20240101
+  n_policies: 120000
+params:
+  outcome: truth

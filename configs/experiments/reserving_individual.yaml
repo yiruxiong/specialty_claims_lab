@@ -1,0 +1,9 @@
+name: reserving_individual
+experiment: reserving_individual
+description: Individual claims reserving out-of-time backtest
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  horizon_years: 2
+  n_snapshots: 3

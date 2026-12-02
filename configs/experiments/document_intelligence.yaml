@@ -1,0 +1,8 @@
+name: document_intelligence
+experiment: document_intelligence
+description: Note extraction, cause classification and clause retrieval
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  k: 3

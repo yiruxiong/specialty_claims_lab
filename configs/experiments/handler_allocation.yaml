@@ -1,0 +1,9 @@
+name: handler_allocation
+experiment: handler_allocation
+description: 'Claim-to-handler allocation: random vs greedy vs MILP'
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+params:
+  n_new_claims: 150
+  spare_per_handler: 10.0

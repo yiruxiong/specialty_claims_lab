@@ -1,0 +1,16 @@
+# Default lab configuration. All parameters are illustrative assumptions (see docs/assumptions_register.md).
+synthetic:
+  seed: 20240101
+  n_policies: 40000
+  first_uw_year: 2015
+  last_uw_year: 2024
+  valuation_date: 2025-12-31
+  n_coverholders: 25
+  n_handlers: 40
+  delegated_authority_share: 0.30
+  excess_layer_share: 0.25
+  early_counsel_true_effect: -0.12
+paths:
+  data_dir: data
+  runs_dir: runs
+large_loss_threshold: 1000000
